@@ -19,3 +19,7 @@ def health():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
+@app.get("/version")
+def version():
+    return jsonify({"version": "1.0.0"})
