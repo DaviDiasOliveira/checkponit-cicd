@@ -15,6 +15,10 @@ def home():
 @app.get("/health")
 def health():
     return jsonify({"status": "healthy"})
+    
+@app.get("/health")
+def health():
+    return jsonify({"status": "healthy"})
 
 
 if __name__ == "__main__":
